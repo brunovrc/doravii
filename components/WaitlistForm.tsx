@@ -26,7 +26,7 @@ export function WaitlistForm() {
       }
 
       setStatus("success");
-      setMessage("Prontinho — você está na lista. Avisamos assim que abrir.");
+      setMessage("Prontinho! Você está na lista. Avisamos assim que abrir.");
       setEmail("");
     } catch (error) {
       setStatus("error");
@@ -65,7 +65,7 @@ export function WaitlistForm() {
       <button
         type="submit"
         disabled={status === "loading"}
-        className="shrink-0 rounded-full bg-gradient-to-r from-accent-start to-accent-end px-6 py-3 text-sm font-semibold text-white transition hover:opacity-90 disabled:opacity-50"
+        className="shrink-0 rounded-full bg-gradient-to-r from-accent-start to-accent-end-deep px-6 py-3 text-sm font-semibold text-white transition hover:opacity-90 disabled:opacity-50"
       >
         {status === "loading" ? "Entrando..." : "Quero entrar na lista"}
       </button>

@@ -8,7 +8,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Doravii — descubra e organize seus doramas",
+  title: "Doravii: descubra e organize seus doramas",
   description:
     "Catálogo curado de doramas: descubra o que assistir, onde assistir e monte sua lista. Sem pirataria, sem enrolação.",
   icons: {
